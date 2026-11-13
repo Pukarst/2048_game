@@ -3,36 +3,37 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>2048 Game</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <div class="game-container">
-        <div class="game-board">
-            <div class="tile">0</div>
-            <div class="tile">1</div>
-            <div class="tile">2</div>
-            <div class="tile">3</div>
-            <div class="tile">4</div>
-            <div class="tile">5</div>
-            <div class="tile">6</div>
-            <div class="tile">7</div>
-            <div class="tile">8</div>
-            <div class="tile">9</div>
-            <div class="tile">10</div>
-            <div class="tile">11</div>
-            <div class="tile">12</div>
-            <div class="tile">13</div>
-            <div class="tile">14</div>
-            <div class="tile">15</div>
+        <div id="game-navbar"></div>
+        <div class="game-stats">
+            <div class="score-container">
+                <span class="stat-label">Score</span>
+                <div class="score-value">
+                    <strong id="score">0</strong>
+                    <span id="score-increase" class="score-increase" aria-live="polite" aria-atomic="true"></span>
+                </div>
+            </div>
+            <div class="timer-container">
+                <span class="stat-label">Time</span>
+                <time id="elapsed-time">00:00</time>
+            </div>
+        </div>
+        <div class="game-board" id="game-board" tabindex="-1" aria-label="2048 game board. Use arrow keys or swipe to move tiles.">
         </div>
         <div class="game-info">
-            <div class="score-container">
-                <span>Score:</span>
-                <span id="score">0</span>
+            <div class="game-controls">
+                <button id="restart-button">Restart Game</button>
             </div>
-            <button id="restart-button">Restart Game</button>
         </div>
+    </div>
+    <div id="game-over-root"></div>
+    <script src="components/tile.js"></script>
+    <script src="components/navbar.js"></script>
+    <script src="components/game-over-dialog.js"></script>
+    <script src="script.js"></script>
 </body>
-<script src="script.js"></script>
 </html>
