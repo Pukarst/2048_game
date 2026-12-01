@@ -2,16 +2,22 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    font-family: cursive;
 }
 
 body{
-    font-family: 'Clear Sans', 'Helvetica Neue', Arial, sans-serif;
     display: flex;
     justify-content: center;
     align-items: center;
     min-height: 100vh;
     padding: 24px 12px;
-    background: #faf8ef;
+    background:
+        radial-gradient(ellipse at 12% 10%, rgb(177 210 190 / 22%), transparent 38%),
+        radial-gradient(ellipse at 88% 12%, rgb(173 202 220 / 20%), transparent 36%),
+        radial-gradient(ellipse at 12% 88%, rgb(154 203 187 / 16%), transparent 35%),
+        radial-gradient(ellipse at 88% 86%, rgb(197 213 181 / 18%), transparent 40%),
+        linear-gradient(135deg, #f5f8f2 0%, #eef4f0 52%, #eaf1f2 100%);
+    background-attachment: fixed;
 }
 
 .game-container{
@@ -146,56 +152,58 @@ body{
 }
 
 .tile-2{
-    background: #eee4da;
+    background: #e5e8ff;
+    color: #4b4f91;
 }
 
 .tile-4{
-    background: #ede0c8;
+    background: #cfd5ff;
+    color: #343876;
 }
 
 .tile-8{
-    background: #f2b179;
-    color: #f9f6f2;
+    background: #b3a9ff;
+    color: #302758;
 }
 
 .tile-16{
-    background: #f59563;
+    background: #7667e8;
     color: #f9f6f2;
 }
 
 .tile-32{
-    background: #f67c5f;
-    color: #f9f6f2;
+    background: #ed84b3;
+    color: #492036;
 }
 
 .tile-64{
-    background: #f65e3b;
-    color: #f9f6f2;
+    background: #df5c8e;
+    color: #3c1730;
 }
 
 .tile-128{
-    background: #edcf72;
-    color: #f9f6f2;
+    background: #35bba8;
+    color: #123b37;
 }
 
 .tile-256{
-    background: #edcc61;
-    color: #f9f6f2;
+    background: #1b9388;
+    color: #082f2c;
 }
 
 .tile-512{
-    background: #edc850;
-    color: #f9f6f2;
+    background: #ffc15e;
+    color: #4f3415;
 }   
 
 .tile-1024{
-    background: #edc53f;
-    color: #f9f6f2;
+    background: #ed9148;
+    color: #3f2110;
 }
 
 .tile-2048{
-    background: #edc22e;
-    color: #f9f6f2;
+    background: linear-gradient(135deg, #ffe078, #ffab58);
+    color: #342414;
 }
 
 
@@ -493,7 +501,13 @@ button{
 }
 
 body.dark-theme{
-    background: #1e1e24;
+    background:
+        radial-gradient(ellipse at 12% 10%, rgb(108 91 180 / 26%), transparent 38%),
+        radial-gradient(ellipse at 88% 12%, rgb(62 122 197 / 20%), transparent 36%),
+        radial-gradient(ellipse at 12% 88%, rgb(26 157 143 / 15%), transparent 35%),
+        radial-gradient(ellipse at 88% 86%, rgb(191 104 76 / 13%), transparent 40%),
+        linear-gradient(135deg, #171823 0%, #20202b 55%, #29232c 100%);
+    background-attachment: fixed;
     color: #f3f0e8;
 }
 
@@ -507,11 +521,11 @@ body.dark-theme{
 }
 
 .dark-theme .tile-2{
-    color: #776e65;
+    color: #4b4f91;
 }
 
 .dark-theme .tile-4{
-    color: #776e65;
+    color: #343876;
 }
 
 .dark-theme button{
