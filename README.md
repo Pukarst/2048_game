@@ -10,7 +10,7 @@ A browser-based 2048 puzzle built with plain HTML, CSS, and JavaScript. It has a
 - Track valid moves and elapsed time; the timer starts on the first move that changes the board.
 - Celebrate reaching 2048 and continue playing afterward.
 - View the final score, time, and move count when the game ends.
-- Switch between light and dark themes; the choice is saved in the browser.
+- Switch between light and dark themes; light mode uses a soft sage and misty blue gradient, and the choice is saved in the browser.
 - Read the rules in an accessible modal dialog.
 - Respect reduced-motion settings for score and timer animations.
 - Restart at any time.
