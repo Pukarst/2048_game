@@ -2,6 +2,8 @@
 
 A browser-based 2048 puzzle built with plain HTML, CSS, and JavaScript. It has a responsive board, light and dark themes, a game timer, score feedback, and a run summary when no moves remain.
 
+**Play online:** [2048 Game](https://pukarst.github.io/2048_game/)
+
 ## Features
 
 - Slide and merge numbered tiles on a 4×4 board.
